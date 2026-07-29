@@ -213,8 +213,8 @@ nav .active::after{
     display:none;
     flex-direction:column;
     justify-content:space-between;
-    width:28px;
-    height:20px;
+    width:32px;
+    height:24px;
     cursor:pointer;
 }
 
@@ -227,7 +227,7 @@ nav .active::after{
 }
 
 #nav-toggle:checked~.website .menu-toggle span:nth-child(1){
-    transform:rotate(45deg) translate(6px,6px);
+    transform:rotate(45deg) translateY(10px);
 }
 
 #nav-toggle:checked~.website .menu-toggle span:nth-child(2){
@@ -235,7 +235,7 @@ nav .active::after{
 }
 
 #nav-toggle:checked~.website .menu-toggle span:nth-child(3){
-    transform:rotate(-45deg) translate(6px,-6px);
+    transform:rotate(-45deg) translateY(-10px);
 }
 
 /*====================================
