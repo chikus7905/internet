@@ -100,7 +100,7 @@ border-bottom:1px solid rgba(255,255,255,.08);
         NAVBAR
 ==============================*/
 
-.navbar{
+/* .navbar{
     display:flex;
     justify-content:space-between;
     align-items:center;
@@ -159,11 +159,11 @@ border-bottom:1px solid rgba(255,255,255,.08);
 
 #menu-toggle{
     display:none;
-}
+} */
 
 /* Hide hamburger on desktop */
 
-.menu-toggle{
+/* .menu-toggle{
     display:none;
     width:32px;
     height:24px;
@@ -190,14 +190,14 @@ border-bottom:1px solid rgba(255,255,255,.08);
 
 #menu-toggle:checked ~ .menu-toggle span:nth-child(3){
     transform:rotate(-45deg) translateY(-10px);
-}
+} */
 
 
 /*==============================
         MOBILE NAVBAR
 ==============================*/
 
-@media (max-width:768px){
+/* @media (max-width:768px){
 
 header{
     padding:15px;
@@ -224,11 +224,11 @@ header{
     width:55px;
     height:32px;
     font-size:16px;
-}
+} */
 
 /* Show hamburger */
 
-.menu-toggle{
+/* .menu-toggle{
     display:flex;
     order:2;
 }
@@ -237,11 +237,11 @@ header{
 
 .theme-btn{
     order:3;
-}
+} */
 
 /* Menu */
 
-.nav-links{
+/* .nav-links{
 
     position:absolute;
 
@@ -274,11 +274,11 @@ header{
 
     border-radius:0 0 15px 15px;
 
-}
+} */
 
 /* Open menu */
 
-#menu-toggle:checked ~ .nav-links{
+/* #menu-toggle:checked ~ .nav-links{
 
     transform:scaleY(1);
 
@@ -300,14 +300,14 @@ header{
 
 /* Hide theme button beside menu on very small screens */
 
-@media (max-width:480px){
+/* @media (max-width:480px){
 
 .logo h1{
     display:none;
 }
 
-}
-}
+}  */
+
 /*==============================
         INTERNET LOGO
 ==============================*/
