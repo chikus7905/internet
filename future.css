@@ -2513,13 +2513,13 @@ footer{
       HAMBURGER MENU
 =====================================*/
 
-/* Hide checkbox */
+/* Hide checkbox
 #nav-toggle{
     display:none;
 }
 
 /* Hamburger Icon */
-.menu-toggle{
+/* .menu-toggle{
     display:none;
     width:32px;
     height:24px;
@@ -2534,15 +2534,15 @@ footer{
     background:#fff;
     border-radius:10px;
     transition:.4s;
-}
+} */
 
 /* Day Theme Hamburger */
-#theme:checked ~ .container .menu-toggle span{
+/* #theme:checked ~ .container .menu-toggle span{
     background:#222;
-}
+} */ */
 
 /* Open state: bars become an X */
-#nav-toggle:checked ~ .container .menu-toggle span:nth-child(1){
+/* #nav-toggle:checked ~ .container .menu-toggle span:nth-child(1){
     transform:rotate(45deg) translateY(10px);
 }
 
@@ -2552,11 +2552,11 @@ footer{
 
 #nav-toggle:checked ~ .container .menu-toggle span:nth-child(3){
     transform:rotate(-45deg) translateY(-10px);
-}
+} */
 
 /* ================= MOBILE MENU ================= */
 
-@media (max-width:768px){
+/* @media (max-width:768px){
 
     .menu-toggle{
         display:flex;
@@ -2592,4 +2592,4 @@ footer{
     #nav-toggle:checked ~ .container .nav-links{
         display:flex;
     }
-}
+
