@@ -124,7 +124,7 @@ header{
             NAVBAR
 =====================================*/
 
-/* nav{
+nav{
     display:flex;
     gap:28px;
 }
@@ -158,13 +158,13 @@ nav a::after{
 nav a:hover::after,
 nav .active::after{
     width:100%;
-} */
+}
 
 /*====================================
         THEME TOGGLE
 =====================================*/
 
-/* .toggle{
+.toggle{
     width:72px;
     height:35px;
     border-radius:40px;
@@ -199,13 +199,13 @@ nav .active::after{
 .toggle span{
     font-size:16px;
     z-index:2;
-} */
+}
 
 /*====================================
         MOBILE MENU TOGGLE
 =====================================*/
 
-/* #nav-toggle{
+#nav-toggle{
     display:none;
 }
 
@@ -236,7 +236,7 @@ nav .active::after{
 
 #nav-toggle:checked~.website .menu-toggle span:nth-child(3){
     transform:rotate(-45deg) translateY(-10px);
-} */
+}
 
 /*====================================
             HERO
