@@ -156,12 +156,12 @@ border-bottom:1px solid rgba(255,255,255,.08);
     animation:textGlow 6s linear infinite;
 }
 /* Checkbox */
-#menu-toggle{
+/* #menu-toggle{
     display:none;
-}
+} */
 
 /* Hamburger icon */
-.menu-toggle{
+/* .menu-toggle{
     display:none;
     width:32px;
     height:24px;
@@ -188,7 +188,7 @@ border-bottom:1px solid rgba(255,255,255,.08);
 
 #menu-toggle:checked ~ .menu-toggle span:nth-child(3){
     transform:rotate(-45deg) translateY(-10px);
-} */
+} */ 
 /*=========================
       MOBILE NAVBAR
 ==========================*/
